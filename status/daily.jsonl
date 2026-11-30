@@ -20,4 +20,5 @@
 {"date":"2026-11-26","expected":288,"observed":3,"passed":3}
 {"date":"2026-11-27","expected":288,"observed":3,"passed":3}
 {"date":"2026-11-28","expected":288,"observed":3,"passed":3}
-{"date":"2026-11-29","expected":273,"observed":4,"passed":4}
+{"date":"2026-11-29","expected":288,"observed":4,"passed":4}
+{"date":"2026-11-30","expected":45,"observed":1,"passed":1}

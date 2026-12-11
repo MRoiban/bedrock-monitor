@@ -31,4 +31,5 @@
 {"date":"2026-12-07","expected":288,"observed":2,"passed":2}
 {"date":"2026-12-08","expected":288,"observed":2,"passed":2}
 {"date":"2026-12-09","expected":288,"observed":2,"passed":2}
-{"date":"2026-12-10","expected":244,"observed":2,"passed":2}
+{"date":"2026-12-10","expected":288,"observed":2,"passed":2}
+{"date":"2026-12-11","expected":125,"observed":1,"passed":1}

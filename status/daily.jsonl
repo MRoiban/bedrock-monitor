@@ -52,4 +52,4 @@
 {"date":"2026-12-28","expected":288,"observed":3,"passed":3}
 {"date":"2026-12-29","expected":288,"observed":3,"passed":3}
 {"date":"2026-12-30","expected":288,"observed":4,"passed":4}
-{"date":"2026-12-31","expected":120,"observed":2,"passed":2}
+{"date":"2026-12-31","expected":214,"observed":3,"passed":3}

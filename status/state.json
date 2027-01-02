@@ -1,13 +1,13 @@
 {
   "version": 1,
   "latest": {
-    "scheduled_at": "2027-01-01T19:02:00.000Z",
-    "observed_at": "2027-01-01T19:04:21.136Z",
+    "scheduled_at": "2027-01-02T00:37:00.000Z",
+    "observed_at": "2027-01-02T00:38:48.101Z",
     "ok": true,
     "http_status": 200,
-    "duration_ms": 415
+    "duration_ms": 413
   },
-  "last_success_at": "2027-01-01T19:04:21.136Z",
+  "last_success_at": "2027-01-02T00:38:48.101Z",
   "failures": 0,
   "successes": 1,
   "incidents": [],
